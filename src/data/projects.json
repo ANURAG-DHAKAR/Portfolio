@@ -13,6 +13,19 @@
     "research": ""
   },
   {
+    "id": 19,
+    "title": "Expensify",
+    "category": "Money Management WebApp",
+    "description": "Track Your Money",
+    "problem": "",
+    "solution": "",
+    "impact": "",
+    "image": "./Images/screenshot-2026-11-23-233406-png-1795457056685.png",
+    "live": "https://app.82.112.230.8.sslip.io/",
+    "github": "",
+    "research": ""
+  },
+  {
     "id": 2,
     "title": "St. J.P. School",
     "category": "Full Stack Website",
