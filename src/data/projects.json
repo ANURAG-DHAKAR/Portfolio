@@ -78,6 +78,19 @@
     "research": "Conducted user interviews and analyzed existing food ordering platforms to identify pain points and desired features."
   },
   {
+    "id": 20,
+    "title": "AquaForce",
+    "category": "Reminder To Drink Water",
+    "description": "HTML CSS JS",
+    "problem": "",
+    "solution": "",
+    "impact": "",
+    "image": "./Images/screenshot-2026-11-24-083908-png-1795489763996.png",
+    "live": "https://anurag-dhakar.github.io/Reminder/",
+    "github": "",
+    "research": ""
+  },
+  {
     "id": 3,
     "title": "Luminark Elevator",
     "category": "Business Website",
